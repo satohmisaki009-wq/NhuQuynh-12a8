@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="vi">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Trang Cá Nhân | Nguyễn Thị Như Quỳnh</title>
+
+		<style>
+		
+			header {
+				background:
+					linear-gradient(rgba(9, 43, 80, 0.65), rgba(9, 43, 80, 0.75)),
+					url("./media/anh-bia.jpg");
+
+				background-size: cover;
+				background-position: center;
+				background-repeat: no-repeat;
+
+				color: white;
+				text-align: center;
+				padding: 100px 20px;
+				min-height: 350px;
+
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
+				align-items: center;
+			}
+		
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+			}
+
+			body {
+				font-family: Arial, sans-serif;
+				background-color: #eef3f8;
+				color: #24415c;
+				line-height: 1.7;
+			}
+
+			header h1 {
+				font-size: 35px;
+				margin-bottom: 10px;
+			}
+
+			nav {
+				background-color: #e8f2fc;
+				color: #123e69;
+				text-align: center;
+				padding: 15px;
+				position: sticky;
+				top: 0;
+			}
+
+			nav a {
+				text-decoration: none;
+				color: #092b50;
+				margin: 0 15px;
+				font-weight: bold;
+			}
+
+			nav a:hover {
+				color: #8fd3ff;
+			}
+
+			.container {
+				width: 85%;
+				max-width: 1000px;
+				margin: 30px auto;
+			}
+
+			section {
+				background: white;
+				padding: 25px;
+				margin-bottom: 25px;
+				border-radius: 15px;
+				box-shadow: 0 3px 10px #c8dff0;
+			}
+
+			h2 {
+				color:  #0b3765;
+				margin-bottom: 15px;
+				border-bottom: 2px solid #b6ddf8;
+				padding-bottom: 8px;
+			}
+
+			.profile {
+				text-align: center;
+			}
+
+			.profile img {
+				width: 180px;
+				height: 180px;
+				border-radius: 50%;
+				object-fit: cover;
+				border: 5px solid #123e69;
+				margin-bottom: 15px;
+			}
+
+			ul {
+				padding-left: 25px;
+			}
+
+			li {
+				margin-bottom: 8px;
+			}
+
+			video {
+				width: 100%;
+				max-width: 650px;
+				border-radius: 12px;
+				display: block;
+				margin: 15px auto;
+			}
+
+			table {
+				width: 100%;
+				border-collapse: collapse;
+				text-align: center;
+			}
+
+			th, td {
+				border: 1px solid #123e69;
+				padding: 12px;
+			}
+
+			th {
+				background-color: #092b50;
+				color: white;
+			}
+
+			tr:nth-child(even) {
+				background-color: #edf7ff;
+			}
+
+			footer {
+				background-color: #092b50;
+				color: white;
+				text-align: center;
+				padding: 20px;
+				margin-top: 30px;
+			}
+			
+			.grid {
+				display: grid;
+				grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+				gap: 16px;
+			}
+
+			.card {
+				background: #f0f7ff;
+				padding: 20px;
+				border-radius: 12px;
+				border: 1px solid rgba(255, 255, 255, 0.08);
+			}
+			
+			#giadinh img {
+				max-width: 100%;
+				height: auto;
+				border-radius: 12px;
+			}
+			
+			#banbe img {
+				max-width: 100%;
+				height: auto;
+				border-radius: 12px;
+			}
+			
+			table {
+				width: 100%;
+				border-collapse: collapse;
+				text-align: center;
+			}
+
+			#daihoc {
+				overflow-x: auto;
+			}
+			.card {
+				transition: 0.3s;
+			}
+
+			.card:hover {
+				transform: translateY(-5px);
+				box-shadow: 0 5px 15px #b6d7f0;
+			}
+			
+			html {
+				scroll-behavior: smooth;
+			}
+		
+			.btn {
+				display: inline-block;
+				margin-top: 25px;
+				padding: 13px 28px;
+				background: #b6d7f0;
+				color: white;
+				text-decoration: none;
+				border-radius: 30px;
+				font-weight: bold;
+			}
+
+			.btn:hover {
+				background: #3b82f6;
+			}
+			
+		
+            #banbe::after, #giadinh::after { content: ""; display: table; clear: both; }
+            video { height: auto; }
+            @media (max-width: 600px) {
+                .container { width: 94%; }
+                nav a { display: inline-block; margin: 5px 8px; }
+                #banbe img, #giadinh img { float: none !important; margin: 10px auto !important; display: block; }
+            }
+        </style>
+	</head>
+
+	<body>
+
+		<header>
+			<h1>WELCOME TO MY WEBSITE</h1>
+			<p>Chào mừng bạn đến với trang web giới thiệu bản thân của tôi!</p>
+		</header>
+
+		<nav>
+			<a href="#banthan">Bản Thân</a>
+			<a href="#dacdiem">Đặc Điểm</a>
+			<a href="#banbe">Bạn Bè</a>
+			<a href="#giadinh">Gia Đình</a>
+			<a href="#video">Video</a>
+			<a href="#daihoc">Đại Học</a>
+			<a href="#contact">Liên Hệ</a>
+		</nav>
+
+		<div class="container">
+
+			<!-- GIỚI THIỆU BẢN THÂN -->
+			<section id="banthan" class="profile">
+				<h2>Một vài thông tin cơ bản</h2>
+
+				<img src="./media/anh-dai-dien.jpg" alt="Ảnh đại diện">
+
+				<h3>Nguyễn Thị Như Quỳnh</h3>
+
+				<p>Ngày sinh: 01/10/2009 (cung Thiên Bình)</p>
+				
+				<p>Học sinh: 12A8 - THPT Tân Hà.</p>
+
+				<p>Quê quán: Chương Mỹ, Hà Nội.</p>
+
+				<p>Địa chỉ: Mỹ Hà, Tân Hà Lâm Hà, Lâm Đồng.</p>
+
+				<p>Ước mơ: Thành công,tự lập và có tài chính.</p>
+				
+				
+			</section>
+
+			<section id="dacdiem" class="profile">
+				<h2>Đặc điểm</h2>
+					<div class="grid">
+						<div class="card">
+							<h3>Sở thích</h3>
+							<p>Đọc sách, nghe nhạc, xem phim, đi du lịch cùng gia đình, đi chơi cùng bạn bè.</p>
+						</div>
+						<div class="card">
+							<h3>Sở Đoản</h3>
+							<p>Các môn tự nhiên, quản lí thời gian học, thuyết phục người khác.</p>
+						</div>
+						<div class="card">
+							<h3>Sở trường</h3>
+							<p>Đàn Piano, làm đồ handmake, trang trí, sửa đồ điện.</p>
+						</div>
+					</div>
+			</section>
+
+			<!-- BẠN BÈ -->
+			<section id="banbe">
+				<h2>Những người bạn thân</h2>
+				<img src="./media/anh-ban-be.jpg" style="width: min(100%, 500px); height: auto; float: right; margin: 0 0 15px 20px;" alt="Ảnh nhóm bạn">
+				<ul>
+					<li><b>Vũ Ngọc Anh Thư:</b> Hài hước, năng động, nhiệt tình.</li>
+					<li><b>Trần Ngọc Trúc Ly:</b> Vui vẻ, hòa đồng, tinh tế, học giỏi.</li>
+					<li><b>Nguyễn Thị Hạnh Duyên:</b> Dịu dàng, tốt bụng, luôn giúp đỡ mọi người.</li>
+					<li><b>Bàn Thị Mỹ Lệ:</b> Hài hước, dịu dàng, tốt bụng.</li>
+					<li><b>Nguyễn Thị Lan Hương:</b> Đanh đá, vui tính, tốt bụng.</li>
+					<li><b>Đõ Thị Mỹ Duyên:</b> Tốt tính, có trách nghiệm, thẳng thắn, vui tính.</li>
+					<li><b>Nguyễn Yến Nhi:</b> Hài hước, hòa đồng, giúp đỡ bạn bè.</li><br>
+				</ul>
+
+				<p>
+					Bạn bè là những người cùng mình chia sẻ niềm vui, nỗi buồn, cùng nhau tạo ra và đi qua những kỷ niệm đẹp trong quãng đời học sinh.
+				</p>
+			</section>
+
+			<!-- GIA ĐÌNH -->
+			<section id="giadinh">
+				<h2>Gia đình</h2>
+				<div><img src="./media/anh-gia-dinh.jpg" style="width: min(100%, 400px); height: auto; float: left; margin: 20px;" alt="Ảnh gia đình"/></div>
+				<ul>
+					<li><b>Bố (1975):</b> Là người Nghiêm túc, cẩn thận, đôi lúc hài hước bất thường, khéo tay, chăm chỉ, luôn quan tâm gia đình.</li>
+					<li><b>Mẹ (1980):</b> Là người dịu dàng, yêu thương, vui tính, nấu ăn ngon, tình cảm.</li>
+					<li><b>Anh cả (2000):</b> Chăm chỉ, hài hước, hơi lạnh lùng, tình cảm.</li>
+					<li><b>Anh hai (2007):</b> Khó ưa, nhây, lì lợm (đánh nhau từ bé đến lớn), hòa đồng với bạn bè.</li><br>
+				</ul>
+
+				<p>
+					Gia đình là nơi bình yên nhất, luôn yêu thương, bao bọc, động viên, ủng hộ mình trên mọi chặng đường và là nơi để trở về sau những mệt mỏi.
+				</p>
+			</section>
+			
+			<!-- VIDEO -->
+			<section id="video">
+				<h2>Video giới thiệu</h2>
+
+				<p>
+					Đây là video giới thiệu về bản thân
+					và những điều mình yêu thích.
+				</p>
+
+				<h3>Video kỷ niệm 1</h3>
+                <video controls preload="metadata">
+                    <source src="./media/video-ky-niem-1.mp4" type="video/mp4">
+                    Trình duyệt không hỗ trợ video.
+                </video>
+                <h3>Video kỷ niệm 2</h3>
+                <video controls preload="metadata">
+                    <source src="./media/video-ky-niem-2.mp4" type="video/mp4">
+                    Trình duyệt không hỗ trợ video.
+                </video>
+                <h3>Ghi âm kỷ niệm</h3>
+                <p>Phần ghi âm sẽ hiển thị khi thêm file âm thanh (MP3, WAV hoặc M4A) vào thư mục media và cập nhật đường dẫn ở đây.</p>
+			</section>
+
+			<!-- NGUYỆN VỌNG ĐẠI HỌC -->
+			<section id="daihoc">
+				<h2>Những nguyện vọng đại học</h2>
+
+				<p>
+					Đây là những trường đại học mà em mong muốn
+					được theo học trong tương lai:
+				</p>
+
+				<table>
+					<tr>
+						<th>Thứ tự</th>
+						<th>Tên trường đại học</th>
+						<th>Ngành học</th>
+						<th>Nguyện vọng</th>
+					</tr>
+
+					<tr>
+						<td>1</td>
+						<td>Đại học Văn Hóa TPHCM </td>
+						<td>Chuyên ngành tổ chức sự kiện văn hóa</td>
+						<td>NV1</td>
+					</tr>
+					
+					<tr>
+						<td>2</td>
+						<td>Đại học Khoa Học Xã Hội và Nhân Văn (USSH)</</td>
+						<td>Tâm lý học</td>
+						<td>NV2</td>
+					</tr>
+
+					<tr>
+						<td>3</td>
+						<td>Đại học Đà Lạt (ĐLU)</td>
+						<td>Hàn Quốc Học</td>
+						<td>NV3</td>
+					</tr>
+
+					<tr>
+						<td>4</td>
+						<td>Đại học Đà Lạt (ĐLU)</td>
+						<td>Quản Trị Dịch Vụ Du lịch và Lữ Hành</td>
+						<td>NV4</td>
+					</tr>
+				</table>
+				<a href="file:///D:/list.html" class="btn">Giới thiệu về ngành học →</a></button>
+			</section>
+
+						
+			<section id="contact">
+				<h2>Liên hệ</h2>
+				<div class="card">
+					<p><strong>Facebook:</strong><a href="https://www.facebook.com/share/1Mk55BQBHJ/"> Mở Trang Cá Nhân</a></p>
+					<p><strong>Facebook:</strong><a href="https://www.facebook.com/tran.ngoc.truc.ly.646248"> Mở Trang Của Người Bạn Thân</a></p>
+					<p><strong>Gmail:</strong> nguyenthinhuquin209@gmail.com</p>
+					<p><strong>SĐT:</strong> 0869182767.</p>
+				</div>
+			</section>
+		</div>
+
+		<footer>
+			<p>NTNQ-01102009</p>
+			<p>Cảm ơn đã ghé thăm trang web!</p>
+		</footer>
+
+	</body>
+</html>
